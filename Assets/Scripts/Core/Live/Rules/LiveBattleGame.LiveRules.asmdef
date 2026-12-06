@@ -1,0 +1,16 @@
+{
+  "name": "LiveBattleGame.LiveRules",
+  "rootNamespace": "",
+  "references": [
+    "LiveBattleGame.BattleCore"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}

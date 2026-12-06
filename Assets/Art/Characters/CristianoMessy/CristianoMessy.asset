@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0142ce99439a253419153088b709cf72, type: 3}
+  m_Name: CristianoMessy
+  m_EditorClassIdentifier: 
+  pairId: CristianoMessi
+  displayName: Cristiano Vs Messi
+  battleMusic:
+  - {fileID: 8300000, guid: 222b030bb5507a44d931156c69662526, type: 3}
+  - {fileID: 8300000, guid: b5e36258f9044cf45a145fe1cf9c01b0, type: 3}
+  - {fileID: 8300000, guid: 7703cac1e1510864eaf185a5e3860dce, type: 3}
+  versusImage: {fileID: 21300000, guid: 1e1be79dc6700da4aadf555b8fca4446, type: 3}
+  versusVoice: {fileID: 8300000, guid: bc1a667a9ee095942a23f92b3a8a5142, type: 3}
+  left:
+    characterName: Cristiano
+    characterCommand: C
+    winningIcon: {fileID: 21300000, guid: d4fe0ddf31f6d48449796908ce69d527, type: 3}
+    losingIcon: {fileID: 21300000, guid: 04084de917bac1748b1fb484261fcd29, type: 3}
+    animatorController: {fileID: 9100000, guid: e3da0855ee111584bbd149bfd95a401e, type: 2}
+    ultimateVideo: {fileID: 32900000, guid: a5a863b6c7e29e94aacab2764ac54aba, type: 3}
+    victoryVideo: {fileID: 32900000, guid: a1dae6fece9a1924bbfc84fe905f1743, type: 3}
+    animations:
+      idle: {fileID: 7400000, guid: ccb0a90fcf0c8c942957d3375276f761, type: 2}
+      punch: {fileID: 7400000, guid: e0e8879ea1b41fd4bad62dc7f7575d0d, type: 2}
+      attack: {fileID: 7400000, guid: 7477dc5da23caa14eadf6c152a2e7f16, type: 2}
+      strongAttack: {fileID: 7400000, guid: ea3105d8a2daf164ab3263c00f581e51, type: 2}
+      push: {fileID: 7400000, guid: e2a6b5e92a269014ea517aa701bccfc6, type: 2}
+      pushStrong: {fileID: 7400000, guid: 87a09efa4f1981a44ae98664fe8cf633, type: 2}
+      victory: {fileID: 7400000, guid: a5d4b0de5998f374a933df5d391835af, type: 2}
+      defeated: {fileID: 7400000, guid: 5a8e5069c8919834396ad53d4bcdfe11, type: 2}
+      teamSelectionVoice: {fileID: 8300000, guid: a5df0894c6823aa4eae1301a66ace296, type: 3}
+      punchAudio:
+      - {fileID: 8300000, guid: 6fa2b7ef2f3f2fa479765705955c0e5b, type: 3}
+      attackAudio:
+      - {fileID: 8300000, guid: e1bac75f068540c448b2ee6447488ef3, type: 3}
+      strongAttackAudio:
+      - {fileID: 8300000, guid: cf286bd8e8582354a83ae401f81d03ce, type: 3}
+      fatalityMovementAudio:
+      - {fileID: 8300000, guid: 2f6123e4d00423044a397800609960ed, type: 3}
+      fatalityVoiceAudio:
+      - {fileID: 8300000, guid: 8372bfa6ad6ca6644bebb4961043b28b, type: 3}
+      fatalityExplosionAudio:
+      - {fileID: 8300000, guid: d31c461672583ca46a7623b9ede7079e, type: 3}
+      ultimateMovementAudio:
+      - {fileID: 8300000, guid: 76c3c3d55c67f484898b40176ddd9609, type: 3}
+      ultimateVideoAudio:
+      - {fileID: 8300000, guid: 6d7af85da2314fc41a9aebaba57bf10c, type: 3}
+      victoryAudio:
+      - {fileID: 8300000, guid: 15ce44cc86ab0664785d71802900ab6b, type: 3}
+      finalVictoryAudio:
+      - {fileID: 8300000, guid: ff02d3dc0b2a00f4d9d7efc1b8aacf11, type: 3}
+      reactionAudio:
+      - {fileID: 8300000, guid: cef2a78b2f7c4f141b55fd3ff89311d5, type: 3}
+      - {fileID: 8300000, guid: 018d3377b1201e042bab93760e26a2f7, type: 3}
+      - {fileID: 8300000, guid: e7de1b0bc87ed94468b9ac67b5f8116d, type: 3}
+  right:
+    characterName: Messi
+    characterCommand: M
+    winningIcon: {fileID: 21300000, guid: ebf779a80ffe5be4581f3fb4ec9a0373, type: 3}
+    losingIcon: {fileID: 21300000, guid: add4e27147a95514480757fe88811c47, type: 3}
+    animatorController: {fileID: 9100000, guid: 68e8f4581d72af246a1d3b6213847779, type: 2}
+    ultimateVideo: {fileID: 32900000, guid: a445b2b76dcda7d4f9314cd4a492f1e3, type: 3}
+    victoryVideo: {fileID: 32900000, guid: 0e80f1ae3df437642821c2d50ee1fb0e, type: 3}
+    animations:
+      idle: {fileID: 7400000, guid: 94d6b900acdf65f4eabae60a78f8883f, type: 2}
+      punch: {fileID: 7400000, guid: 55ccfcbd6c501554b8b6d37be09534f6, type: 2}
+      attack: {fileID: 7400000, guid: 91ce84512f4c4c34f9a0087d7a47110f, type: 2}
+      strongAttack: {fileID: 7400000, guid: 2662f9ff98adabe428460439090bf656, type: 2}
+      push: {fileID: 7400000, guid: 958e949ffeede0344b8f895d30be7c70, type: 2}
+      pushStrong: {fileID: 7400000, guid: e02222374cd64fa45af42c85b8de4142, type: 2}
+      victory: {fileID: 7400000, guid: 424b25ab729c1ef46a498ce3c5d3d3ee, type: 2}
+      defeated: {fileID: 7400000, guid: b8b07c1bf160e52469e7b617e6473158, type: 2}
+      teamSelectionVoice: {fileID: 8300000, guid: d21fbde37e488e747a980b40a9a901a9, type: 3}
+      punchAudio:
+      - {fileID: 8300000, guid: 99e815b4397db6e47b440c85b8e59ef2, type: 3}
+      attackAudio:
+      - {fileID: 8300000, guid: 5bb286242aaff4c4b9ac5319d63df672, type: 3}
+      strongAttackAudio:
+      - {fileID: 8300000, guid: c2afd585b6d9b444e9adfceecad6fa82, type: 3}
+      fatalityMovementAudio:
+      - {fileID: 8300000, guid: bc7aa0ce51833404db58058fc005314a, type: 3}
+      fatalityVoiceAudio:
+      - {fileID: 8300000, guid: fb1c4fe1a02115445961e6c3e5f8833f, type: 3}
+      fatalityExplosionAudio:
+      - {fileID: 8300000, guid: a4614d864f7fa384980cc8ad958f209c, type: 3}
+      ultimateMovementAudio:
+      - {fileID: 8300000, guid: 76c3c3d55c67f484898b40176ddd9609, type: 3}
+      ultimateVideoAudio:
+      - {fileID: 8300000, guid: db7e63d91aae6c64591e24549ff4541e, type: 3}
+      victoryAudio:
+      - {fileID: 8300000, guid: 15ce44cc86ab0664785d71802900ab6b, type: 3}
+      finalVictoryAudio:
+      - {fileID: 8300000, guid: 0cba1fd109df3eb4f9a66d731e272cc6, type: 3}
+      reactionAudio:
+      - {fileID: 8300000, guid: cef2a78b2f7c4f141b55fd3ff89311d5, type: 3}
+      - {fileID: 8300000, guid: 018d3377b1201e042bab93760e26a2f7, type: 3}
+      - {fileID: 8300000, guid: e7de1b0bc87ed94468b9ac67b5f8116d, type: 3}

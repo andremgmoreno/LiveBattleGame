@@ -1,0 +1,22 @@
+{
+  "name": "LiveBattleGame.Tests.EditMode",
+  "rootNamespace": "LiveBattleGame.Tests",
+  "references": [
+    "LiveBattleGame.BattleCore",
+    "LiveBattleGame.LiveRules"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

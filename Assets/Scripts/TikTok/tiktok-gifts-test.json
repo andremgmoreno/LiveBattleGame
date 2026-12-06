@@ -1,0 +1,52 @@
+{
+  "gifts": [
+    {
+      "id": 5655,
+      "name": "Rose",
+      "coins": 1,
+      "gameGiftId": "rose"
+    },
+    {
+      "id": 5269,
+      "name": "TikTok",
+      "coins": 1,
+      "gameGiftId": "tiktok"
+    },
+    {
+      "id": 5487,
+      "name": "Finger Heart",
+      "coins": 5,
+      "gameGiftId": "finger_heart"
+    },
+    {
+      "id": 167001,
+      "name": "Wave Firework",
+      "coins": 5,
+      "gameGiftId": "wave_firework"
+    },
+    {
+      "id": 6560,
+      "name": "Tiny Diny",
+      "coins": 10,
+      "gameGiftId": "tiny_diny"
+    },
+    {
+      "id": 9947,
+      "name": "Friendship Necklace",
+      "coins": 10,
+      "gameGiftId": "friendship_necklace"
+    },
+    {
+      "id": 5879,
+      "name": "Doughnut",
+      "coins": 30,
+      "gameGiftId": "doughnut"
+    },
+    {
+      "id": 17490,
+      "name": "Capybara",
+      "coins": 30,
+      "gameGiftId": "capybara"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+TestResults/
+
+# IDE and generated project files
+.vs/
+.idea/
+Archive/
+*.csproj
+*.sln
+*.slnx
+!Youtube/Service/YouTubeChatService/YouTubeChatService.csproj
+!Youtube/Service/YouTubeChatService/YouTubeChatService.slnx
+*.user
+*.pidb
+*.booproj
+*.svclog
+
+# .NET build and local OAuth data
+**/bin/
+**/obj/
+**/token/
+**/client_secret.json
+!**/client_secret.example.json
+**/twitch_oauth.json
+**/*oauth*.json
+**/*OAuth*.json
+*.ulf
+*.alf

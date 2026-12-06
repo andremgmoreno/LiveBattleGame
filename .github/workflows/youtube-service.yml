@@ -1,0 +1,38 @@
+name: YouTube Chat Service
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Youtube/Service/YouTubeChatService/**'
+      - '.github/workflows/youtube-service.yml'
+  pull_request:
+    paths:
+      - 'Youtube/Service/YouTubeChatService/**'
+      - '.github/workflows/youtube-service.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build .NET 10 service
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Youtube/Service/YouTubeChatService
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Set up .NET SDK
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Restore dependencies
+        run: dotnet restore YouTubeChatService.csproj
+
+      - name: Build Release
+        run: dotnet build YouTubeChatService.csproj --configuration Release --no-restore

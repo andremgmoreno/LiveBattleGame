@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0142ce99439a253419153088b709cf72, type: 3}
+  m_Name: SilvioFausto
+  m_EditorClassIdentifier: 
+  pairId: SilvioFausto
+  displayName: Silvio Vs Fausto
+  battleMusic:
+  - {fileID: 8300000, guid: 9be9d82e4b1fa6d4f9bd51a6c271078f, type: 3}
+  - {fileID: 8300000, guid: 54a6667692f95b34fb09550460b76dd5, type: 3}
+  - {fileID: 8300000, guid: 3191194c8d981544e8b1c825c874500f, type: 3}
+  versusImage: {fileID: 21300000, guid: d54a82eaa12b893408ed7dcb3de16fc3, type: 3}
+  versusVoice: {fileID: 8300000, guid: a60165b76cd031b46a27e5c9904deb78, type: 3}
+  left:
+    characterName: Silvio
+    characterCommand: S
+    winningIcon: {fileID: 21300000, guid: 7cf3a7e6e0efd154b9623bb4075c27dc, type: 3}
+    losingIcon: {fileID: 21300000, guid: d54226fe3d6ebaa47b56cbc404076b92, type: 3}
+    animatorController: {fileID: 9100000, guid: c180ef0d358dec8469ba7ec13f97d2b7, type: 2}
+    ultimateVideo: {fileID: 32900000, guid: c20cf087313b3734b88aba70c65e84a4, type: 3}
+    victoryVideo: {fileID: 32900000, guid: 3372bd8ae12d9064fb225ffcda04ffb1, type: 3}
+    animations:
+      idle: {fileID: 7400000, guid: 9d9448b48d3007742a5efa6ab3c80e37, type: 2}
+      punch: {fileID: 7400000, guid: 0333634a5251c954097721b6b7694583, type: 2}
+      attack: {fileID: 7400000, guid: ba6eb1cd4b6cb4b4c9058fb32a9887f9, type: 2}
+      strongAttack: {fileID: 7400000, guid: 7412622dd87a46c429649da42c35af74, type: 2}
+      push: {fileID: 7400000, guid: ae57142ed6b34ec4196c6ea3862d241c, type: 2}
+      pushStrong: {fileID: 7400000, guid: 2a4a2154e11034a489e3e79d1aff6805, type: 2}
+      victory: {fileID: 7400000, guid: 393c172be3583ab4cbdd2a0bbd95a207, type: 2}
+      defeated: {fileID: 7400000, guid: 00c1a192d24ba094a808902776792444, type: 2}
+      teamSelectionVoice: {fileID: 8300000, guid: 17c4a7c98ad2df541a9d7bc441aab0c8, type: 3}
+      punchAudio:
+      - {fileID: 8300000, guid: 6fa2b7ef2f3f2fa479765705955c0e5b, type: 3}
+      attackAudio:
+      - {fileID: 8300000, guid: e1bac75f068540c448b2ee6447488ef3, type: 3}
+      strongAttackAudio:
+      - {fileID: 8300000, guid: cf286bd8e8582354a83ae401f81d03ce, type: 3}
+      fatalityMovementAudio:
+      - {fileID: 8300000, guid: 2f6123e4d00423044a397800609960ed, type: 3}
+      fatalityVoiceAudio:
+      - {fileID: 8300000, guid: ac7a3b1c7e19ee04e86ba2cf047477d6, type: 3}
+      fatalityExplosionAudio:
+      - {fileID: 8300000, guid: d31c461672583ca46a7623b9ede7079e, type: 3}
+      ultimateMovementAudio:
+      - {fileID: 8300000, guid: 76c3c3d55c67f484898b40176ddd9609, type: 3}
+      ultimateVideoAudio: []
+      victoryAudio:
+      - {fileID: 8300000, guid: 15ce44cc86ab0664785d71802900ab6b, type: 3}
+      finalVictoryAudio: []
+      reactionAudio:
+      - {fileID: 8300000, guid: cef2a78b2f7c4f141b55fd3ff89311d5, type: 3}
+      - {fileID: 8300000, guid: 018d3377b1201e042bab93760e26a2f7, type: 3}
+      - {fileID: 8300000, guid: e7de1b0bc87ed94468b9ac67b5f8116d, type: 3}
+  right:
+    characterName: "Faust\xE3o"
+    characterCommand: F
+    winningIcon: {fileID: 21300000, guid: 9d406c4e0c11e844f9b396fbfa5fd7f3, type: 3}
+    losingIcon: {fileID: 21300000, guid: 77c3e9f01b9fec2449163a61220f32d0, type: 3}
+    animatorController: {fileID: 9100000, guid: 83b10bda289fcf442844590c4a41674f, type: 2}
+    ultimateVideo: {fileID: 32900000, guid: 90ce80dad02c11b4a933544a79c53833, type: 3}
+    victoryVideo: {fileID: 32900000, guid: 008a2c45cf34c3940887d14502023ecd, type: 3}
+    animations:
+      idle: {fileID: 7400000, guid: 932257d517cb567489f4bfa943c1511e, type: 2}
+      punch: {fileID: 7400000, guid: 798fc109f0fe19747b39d818b616f0ee, type: 2}
+      attack: {fileID: 7400000, guid: 1f1c32fa02559844bb0de1ae6f2c3fc4, type: 2}
+      strongAttack: {fileID: 7400000, guid: 7a6bb953d2ea3514996321a428b4371d, type: 2}
+      push: {fileID: 7400000, guid: 0cc3fe0de282d404aa1f09a6c907f9a0, type: 2}
+      pushStrong: {fileID: 7400000, guid: 73bedbf57edb94944bac4c6b45103154, type: 2}
+      victory: {fileID: 7400000, guid: 49e8ce084776dac4abb4e19ad04541ea, type: 2}
+      defeated: {fileID: 7400000, guid: f9f03c05cef610e41a0e812528b2771b, type: 2}
+      teamSelectionVoice: {fileID: 8300000, guid: 7d965519bb9b6154897d66f09069209f, type: 3}
+      punchAudio:
+      - {fileID: 8300000, guid: 99e815b4397db6e47b440c85b8e59ef2, type: 3}
+      attackAudio:
+      - {fileID: 8300000, guid: 5bb286242aaff4c4b9ac5319d63df672, type: 3}
+      strongAttackAudio:
+      - {fileID: 8300000, guid: c2afd585b6d9b444e9adfceecad6fa82, type: 3}
+      fatalityMovementAudio:
+      - {fileID: 8300000, guid: bc7aa0ce51833404db58058fc005314a, type: 3}
+      fatalityVoiceAudio:
+      - {fileID: 8300000, guid: 6e5b0eb3a74e2c24db951cba4febc71b, type: 3}
+      fatalityExplosionAudio:
+      - {fileID: 8300000, guid: a4614d864f7fa384980cc8ad958f209c, type: 3}
+      ultimateMovementAudio:
+      - {fileID: 8300000, guid: 76c3c3d55c67f484898b40176ddd9609, type: 3}
+      ultimateVideoAudio: []
+      victoryAudio:
+      - {fileID: 8300000, guid: 15ce44cc86ab0664785d71802900ab6b, type: 3}
+      finalVictoryAudio: []
+      reactionAudio:
+      - {fileID: 8300000, guid: cef2a78b2f7c4f141b55fd3ff89311d5, type: 3}
+      - {fileID: 8300000, guid: 018d3377b1201e042bab93760e26a2f7, type: 3}
+      - {fileID: 8300000, guid: e7de1b0bc87ed94468b9ac67b5f8116d, type: 3}

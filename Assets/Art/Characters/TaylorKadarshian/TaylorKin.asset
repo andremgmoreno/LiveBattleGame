@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0142ce99439a253419153088b709cf72, type: 3}
+  m_Name: TaylorKin
+  m_EditorClassIdentifier: 
+  pairId: TaylorKin
+  displayName: Taylor Vs Kin
+  battleMusic:
+  - {fileID: 8300000, guid: 7c4b5e56e82c90c45923fdd46754547f, type: 3}
+  - {fileID: 8300000, guid: cdda268201f7b7440a7d2c98bd29b0f3, type: 3}
+  - {fileID: 8300000, guid: cd148865b29d5fc4989f8b90a1efb1cd, type: 3}
+  versusImage: {fileID: 21300000, guid: f8ea98964b0548f45a614c2a7a900744, type: 3}
+  versusVoice: {fileID: 8300000, guid: e052b9ee569f5f4419647114c2d229b9, type: 3}
+  left:
+    characterName: Taylor
+    characterCommand: T
+    winningIcon: {fileID: 21300000, guid: a2737d1dc047fec4f9528cf78a87a208, type: 3}
+    losingIcon: {fileID: 21300000, guid: 93ca847c4655d4641ba59793d6901b9c, type: 3}
+    animatorController: {fileID: 9100000, guid: 5d053634aff664e45813f0b9ffca1297, type: 2}
+    ultimateVideo: {fileID: 32900000, guid: f73c1f50a9f38fb4aafd797b09b2ea13, type: 3}
+    victoryVideo: {fileID: 32900000, guid: 3e412f88d9f68a244abf95e462e60466, type: 3}
+    animations:
+      idle: {fileID: 7400000, guid: 4b19b48e0fe091a4c955ee405ed2e8a8, type: 2}
+      punch: {fileID: 7400000, guid: 73c62b044fa24a9469afce6e98ca77a4, type: 2}
+      attack: {fileID: 7400000, guid: 09051e3f9fdb51542a4dd78cf77cd409, type: 2}
+      strongAttack: {fileID: 7400000, guid: 64605600a985271409d835b26954c3ad, type: 2}
+      push: {fileID: 7400000, guid: f870198bb6f30a945b93f692a60b8be7, type: 2}
+      pushStrong: {fileID: 7400000, guid: bb28a0e8a80169248b1609a3050479d5, type: 2}
+      victory: {fileID: 7400000, guid: 3de7331d8f51ed64080ef1f8505213df, type: 2}
+      defeated: {fileID: 7400000, guid: 9951977ecff9a1c4781f4cec88fbee08, type: 2}
+      teamSelectionVoice: {fileID: 8300000, guid: b6743aa15dae5134e908ff98779c19ab, type: 3}
+      punchAudio:
+      - {fileID: 8300000, guid: 6fa2b7ef2f3f2fa479765705955c0e5b, type: 3}
+      attackAudio:
+      - {fileID: 8300000, guid: e1bac75f068540c448b2ee6447488ef3, type: 3}
+      strongAttackAudio:
+      - {fileID: 8300000, guid: cf286bd8e8582354a83ae401f81d03ce, type: 3}
+      fatalityMovementAudio:
+      - {fileID: 8300000, guid: 2f6123e4d00423044a397800609960ed, type: 3}
+      fatalityVoiceAudio:
+      - {fileID: 8300000, guid: ab55cdc420c63634fbe072bce62fdcd8, type: 3}
+      fatalityExplosionAudio:
+      - {fileID: 8300000, guid: d31c461672583ca46a7623b9ede7079e, type: 3}
+      ultimateMovementAudio:
+      - {fileID: 8300000, guid: 76c3c3d55c67f484898b40176ddd9609, type: 3}
+      ultimateVideoAudio: []
+      victoryAudio:
+      - {fileID: 8300000, guid: 15ce44cc86ab0664785d71802900ab6b, type: 3}
+      finalVictoryAudio: []
+      reactionAudio:
+      - {fileID: 8300000, guid: cef2a78b2f7c4f141b55fd3ff89311d5, type: 3}
+      - {fileID: 8300000, guid: 018d3377b1201e042bab93760e26a2f7, type: 3}
+      - {fileID: 8300000, guid: e7de1b0bc87ed94468b9ac67b5f8116d, type: 3}
+  right:
+    characterName: Kardashian
+    characterCommand: K
+    winningIcon: {fileID: 21300000, guid: c35c452229ff23740b7db32bfa2db1a1, type: 3}
+    losingIcon: {fileID: 21300000, guid: 6b883382f9355bc4fb9ac47fd3873346, type: 3}
+    animatorController: {fileID: 9100000, guid: ded3c86efadd3c946a5ad5f2faa88386, type: 2}
+    ultimateVideo: {fileID: 32900000, guid: c575027e27fed6141864dd100fa9f921, type: 3}
+    victoryVideo: {fileID: 32900000, guid: 0b89181861f70b94a9e5c9824ecf6b60, type: 3}
+    animations:
+      idle: {fileID: 7400000, guid: c6d45f51db5606e4c980fe8472dc7ef5, type: 2}
+      punch: {fileID: 7400000, guid: 45faf128441bdce4cb45ad6599ae939f, type: 2}
+      attack: {fileID: 7400000, guid: f4c569e0759e7624b8c7182a228aef26, type: 2}
+      strongAttack: {fileID: 7400000, guid: 192aaa6ca98daa5438530ae44af68e0b, type: 2}
+      push: {fileID: 7400000, guid: d3c1bf319fef6854fb16a4c3c4c7663c, type: 2}
+      pushStrong: {fileID: 7400000, guid: 8b802e952c76b194a89ed677ca9ce030, type: 2}
+      victory: {fileID: 7400000, guid: 01f765bf31679424c97288b1c603c14c, type: 2}
+      defeated: {fileID: 7400000, guid: 5e81e9c3ef3945547949561b71bc019d, type: 2}
+      teamSelectionVoice: {fileID: 8300000, guid: e3a62347d310d664d872960dcc7ca658, type: 3}
+      punchAudio:
+      - {fileID: 8300000, guid: 99e815b4397db6e47b440c85b8e59ef2, type: 3}
+      attackAudio:
+      - {fileID: 8300000, guid: 5bb286242aaff4c4b9ac5319d63df672, type: 3}
+      strongAttackAudio:
+      - {fileID: 8300000, guid: c2afd585b6d9b444e9adfceecad6fa82, type: 3}
+      fatalityMovementAudio:
+      - {fileID: 8300000, guid: bc7aa0ce51833404db58058fc005314a, type: 3}
+      fatalityVoiceAudio:
+      - {fileID: 8300000, guid: c1bfb16a0773b8b47bffe92f475d38b7, type: 3}
+      fatalityExplosionAudio:
+      - {fileID: 8300000, guid: a4614d864f7fa384980cc8ad958f209c, type: 3}
+      ultimateMovementAudio:
+      - {fileID: 8300000, guid: 76c3c3d55c67f484898b40176ddd9609, type: 3}
+      ultimateVideoAudio: []
+      victoryAudio:
+      - {fileID: 8300000, guid: 15ce44cc86ab0664785d71802900ab6b, type: 3}
+      finalVictoryAudio: []
+      reactionAudio:
+      - {fileID: 8300000, guid: cef2a78b2f7c4f141b55fd3ff89311d5, type: 3}
+      - {fileID: 8300000, guid: 018d3377b1201e042bab93760e26a2f7, type: 3}
+      - {fileID: 8300000, guid: e7de1b0bc87ed94468b9ac67b5f8116d, type: 3}

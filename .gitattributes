@@ -1,0 +1,33 @@
+* text=auto
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.psd binary
+*.psb binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.exr binary
+*.hdr binary
+*.mp4 binary
+*.mov binary
+*.avi binary
+*.webm binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.aiff binary
+*.flac binary
+*.ttf binary
+*.otf binary
+*.fbx binary
+*.dll binary
+*.pdb binary
+*.zip binary
+
+# Unity media assets are stored outside the regular Git object database.
+Assets/**/*.png filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.mp3 filter=lfs diff=lfs merge=lfs -text
+Assets/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
